@@ -11,3 +11,7 @@ Alternativno i ovdje korišteno, semantička stabla (semantički tableux) za GL 
 
 * Generator formula koji permutira moguće WFF-ove u GL.
 * Izgradnja stabla za provjeru dane WFF F (vrijedi li GL |- F)
+
+# Zašto
+
+Ako ne budem kreativniji od implementiranja algoritama, ovo je kandidat za moj završni rad na preddip studiju.
