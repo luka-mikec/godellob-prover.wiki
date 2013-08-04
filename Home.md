@@ -15,3 +15,4 @@ Alternativno i ovdje korišteno, semantička stabla (semantički tableux) za GL 
 # Zašto
 
 Ako ne budem kreativniji od implementiranja algoritama, ovo je kandidat za moj završni rad na preddip studiju.
+U svakom slučaju mislim da je GL teoremstvo vrlo uzbudljivo zbog svoje apstraktnosti, u prvom poglavlju The Logic of Provability G. Boolosa dani su izvodi nekih zanimljivijih teorema.
