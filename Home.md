@@ -7,12 +7,12 @@ Za GL postoji Kripke-Kangerova semantika ([F], klasa konverzno dobro utemeljenih
 
 Alternativno i ovdje korišteno, semantička stabla (semantički tableux) za GL daju efikasniju efektivnu proceduru za provjeru teoremstva. 
 
-# Što je [što će biti] sadržano
+# Što je sadržano
 
 * Generator formula koji permutira moguće WFF-ove u GL.
 * Izgradnja stabla za provjeru dane WFF F (vrijedi li GL |- F)
-* Veeelike baze dokazanih teorema
+* Provjera zanimljivosti danih fomula
 
 # Zašto
 
-GL teoremstvo je zanimljivo zbog svoje apstraktnosti. Za primjere, u prvom poglavlju The Logic of Provability G. Boolosa dani su izvodi nekih zanimljivijih teorema. Možda ću ovo iskoristiti kao završni rad na preddip. studiju.
+GL teoremstvo je zanimljivo zbog svoje apstraktnosti. Za primjere, u prvom poglavlju The Logic of Provability G. Boolosa dani su izvodi nekih zanimljivijih teorema. Ovaj kod je iskorišten kao dio mog završnog rada na preddip. studiju.
